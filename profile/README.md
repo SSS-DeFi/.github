@@ -1,86 +1,123 @@
 # SSS DeFi
 
+**Private Stablecoin Trading System**  
 **CEX Experience · DEX Trust**
 
-SSS is a fully on-chain trading system built on the Internet Computer (ICP).
+SSS is a private, CEX-grade, fully on-chain trading system built on the Internet Computer (ICP).
 
-We are building a new category of crypto trading infrastructure — combining the performance of centralized exchanges with the trust and verifiability of decentralized systems.
+We are building a new category of crypto trading infrastructure that combines:
 
----
-
-## 🚀 What is SSS?
-
-SSS (Safe · Simple · Swift) introduces a new architecture for on-chain trading:
-
-- Internal ledger (gasless UX)
-- Orderbook-style execution
-- Limit orders with partial fills
-- Deterministic and verifiable settlement
-- Fully on-chain logic (no off-chain matching engine)
-
-Unlike AMMs, SSS is not constrained by liquidity curves.  
-Unlike CEXs, SSS does not require custody.
+- the user experience of centralized exchanges;
+- the verifiability of decentralized systems;
+- the speed and architecture of ICP;
+- stablecoin-focused public markets;
+- cross-chain funding routes;
+- wallet and agent-ready APIs.
 
 ---
 
-## ⚙️ Key Design
+## What is SSS?
 
-### 1. Internal Ledger
-Balances are maintained within the system for instant updates and smooth UX.
+SSS is evolving from an ICP-native DeFi prototype into an exchange-grade on-chain trading infrastructure layer.
 
-### 2. Hybrid Execution Model
-- ~150ms ACK (instant feedback)
-- ~2–3s Finalized (on-chain settlement)
+The latest public beta stack includes:
 
-### 3. Orderbook-like Trading
-Supports:
-- Limit orders
-- Partial fills
-- Precise execution
-
----
-
-## 🌐 Explore
-
-- 🌍 Website: https://www.sssdefi.ai  
-- 📖 Docs: https://docs.sssdefi.ai  
-- ⚡ App: https://app.sssdefi.ai  
+- Ethereum Mainnet funding routes for ETH, USDT and USDC;
+- canonical USDT and USDC trading balances inside SSS;
+- CEX-style public markets such as ICP/USDT, ICP/USDC, ETH/USDT, ETH/USDC and USDC/USDT;
+- internal ledger architecture for smoother trading UX;
+- deterministic and verifiable settlement;
+- reserve, solvency and route safety controls;
+- Wallet Swap Flow v2 for wallets and ecosystem applications;
+- Agent Kit v1.2 for wallets, bots and AI agents;
+- Growth Room for early public beta participation.
 
 ---
 
-## 📚 Read
+## Performance
 
-- Why Crypto Will Converge to Full On-Chain Trading Systems  
-  https://www.sssdefi.ai/blog/why-crypto-will-converge-to-full-chain-trading-platforms-en  
+SSS is designed for fast exchange-like feedback while preserving on-chain finality.
 
-- 中文版  
-  https://www.sssdefi.ai/blog/why-crypto-will-converge-to-full-chain-trading-platforms-cn  
+In optimized paths:
 
----
-
-## 🧠 Architecture Direction
-
-SSS represents a new paradigm:
-
-> Not AMM  
-> Not CEX  
-> But a fully on-chain trading system
-
-We believe this model will become the dominant form of crypto trading infrastructure.
+- trades can complete in as fast as about 0.15 seconds;
+- on-chain finality can complete around 1.5 seconds.
 
 ---
 
-## 📡 Follow
+## Agent Kit v1.2
 
-- X (Twitter): https://x.com/SSS_DeFi  
-- Dev.to: https://dev.to/sssdefi  
-- Medium: https://medium.com/@sssdefi  
-- Paragraph: https://paragraph.com/@0x64be348b74de5714e575d521615e8a569c00f55f  
+**AI plans. SSS executes on-chain.**
+
+SSS Agent Kit v1.2 gives external agents deterministic trading interfaces.
+
+Currently supported:
+
+- market context;
+- portfolio read;
+- swap preview;
+- limit order draft preview;
+- self-account swap submit;
+- action status by client_tx_id;
+- recent action history.
+
+Important boundaries:
+
+- SSS does not host the AI backend;
+- SSS does not store user LLM keys;
+- SSS does not custody user private keys;
+- agents use their own dedicated Principal;
+- withdrawals are disabled for agents;
+- delegated trading is disabled.
+
+Agent Kit docs:
+
+https://docs.sssdefi.ai/ai-agent-kit
+
+Agent Manifest:
+
+https://docs.sssdefi.ai/agent-manifest.json
+
+OpenClaw Quickstart:
+
+https://docs.sssdefi.ai/ai/openclaw-skill/QUICKSTART.md
 
 ---
 
-## ⚠️ Status
+## Public Beta Upgrade
 
-SSS is currently in public test.
+Read the latest major infrastructure upgrade:
 
-We welcome feedback from builders, traders, and researchers.
+https://www.sssdefi.ai/blog/sss-public-beta-major-infrastructure-upgrade-en
+
+中文版本：
+
+https://www.sssdefi.ai/blog/sss-public-beta-major-infrastructure-upgrade-zh
+
+---
+
+## Explore
+
+- Website: https://www.sssdefi.ai
+- App: https://app.sssdefi.ai
+- Docs: https://docs.sssdefi.ai
+- Wallet Swap Flow v2: https://docs.sssdefi.ai/wallet-swap-flow
+- Agent Kit v1.2: https://docs.sssdefi.ai/ai-agent-kit
+- Growth Room: https://www.sssdefi.ai/growth
+
+---
+
+## Follow
+
+- X: https://x.com/SSS_DeFi
+- Dev.to: https://dev.to/sssdefi
+- Medium: https://medium.com/@sssdefi
+- Paragraph: https://paragraph.com/@0x64be348b74de5714e575d521615e8a569c00f55f
+
+---
+
+## Status
+
+SSS is currently in public beta.
+
+We welcome traders, liquidity providers, wallet developers, bot builders, AI agent builders, researchers, testers and community contributors.
